@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local app data
+chroma_db/
+triage_tickets.db
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
